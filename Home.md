@@ -9,8 +9,8 @@ The Robotic Arm V3 is an update of the robotic arm v2, created at Humanos3D. The
     1. [Form Fitting Insert](https://github.com/Humanos3D/ElMedalloBionicArm/wiki/v1-Form-Fitting-Insert)
 1. Manufacture
     1. [Printing](https://github.com/Humanos3D/ElMedalloBionicArm/wiki/v1-Printing)
-    1. [EMG Sender and EMG Receiver]()
-    1. [Loading Code]()
+    1. [Circuitry: ESP32 and ESP8266](https://github.com/Humanos3D/RoboticArmV3/wiki/Circuitry-Version-3)
+    1. [Loading Code](https://github.com/Humanos3D/RoboticArmV3/wiki/Loading-code-V3)
 1. Assembly
     1. [Assembling Kwawu Arm](https://github.com/Humanos3D/RoboticArmV2/wiki/Assembling-Kwawu-Arm-for-V2) 
 1. User Guide

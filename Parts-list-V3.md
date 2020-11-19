@@ -2,17 +2,21 @@
 This chapter contains a list of parts and tools needed/recommended for the assembly of the Robotic Arm V3: Wireless Arm. For the activation of the device by the user, it was decided to implement the same activation process by muscle contraction with the non-invasive electromyography sensor of the previous versions.
 
 ## Components Overview
-These are the main components needed to make a functioning prototype of the prosthetic, many more small components are needed than this to construct an arm you can deliver to a recipient. This is simply meant to give you an idea of the primary components that go into the bionic prosthetic. Take into account that the OYMotion sensor consists of two boards communicated by a Jack type analog audio connection; The range of the input EMG signal on the sensor board is ± 1.5 mV, which after passing through a second board which contains an instrumentation and filtration amplifier circuit, delivers the signal in a range of 0 ~ 3.0V
+These are the main components needed to make a functioning prototype of the prosthetic, many more small components are needed than this to construct an arm you can deliver to a recipient. This is simply meant to give you an idea of the primary components that go into the bionic prosthetic. Take into account that the OYMotion sensor consists of two boards communicated by a Jack type analog audio connection; The range of the input EMG signal on the sensor board is ± 1.5 mV, which after passing through a second board which contains an instrumentation and filtration amplifier circuit, delivers the signal in a range of 0 ~ 3.0V.
 
  Picture | Description
 -----|---
-![](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Part-Servo.jpg) |  MG-996R Servo Motor.
+<img src= "https://github.com/Humanos3D/RoboticArmV2/blob/master/wiki_images/511-1000_1000.jpg" width = "150"> |  Two MG92B Servo Motor.
 ![](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Part-Battery.jpg) | 2x 18650 Batteries (We recommend 4 so that the patient can charge 2 batteries while using 2 batteries)
+![](https://github.com/Humanos3D/RoboticArmV2/blob/master/wiki_images/descarga.jpg) | A LiPo 3.7 V/ 1500 mAh battery 
 ![](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Part-EMG.jpg) |  OY Motion EMG Sensor
-<img src =  "https://github.com/enable-medellin/RoboticArmV2/blob/master/wiki_images/Arduino-nano.jpg" width = "100"> | Arduino Nano
+<img src =  "https://github.com/Humanos3D/RoboticArmV2/blob/master/wiki_images/esp8266.png"> | ESP8266 SoC
+<img src =  "https://github.com/Humanos3D/RoboticArmV2/blob/master/wiki_images/esp32.jpg"> | ESP32 SoC
+<img src =  "https://github.com/Humanos3D/RoboticArmV2/blob/master/wiki_images/uno.jpg" width = "180"> | Arduino UNO
 ![](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Parts-MiscElec.jpg) | Misc Electronics. If you are a hobbyist in electronics you many have 
 ![](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Part-BatteryCharger.jpg) | Battery Charger
 ![](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-Part-FishingLine.jpg) | 40-50 kg Strength Braided Dyneema Fishing Line. This acts as an artificial tendon linking the servo motors to the fingers. 
+<img src =  "https://github.com/Humanos3D/RoboticArmV2/blob/master/wiki_images/Ultrafuse-PLA-Green-160219008535.png" width = "170"> | PLA filament
 
 # Required Tools
  Picture | Description

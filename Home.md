@@ -1,21 +1,20 @@
 # Robotic Arm Version 3: Wireless Arm
 
-The Robotic Arm V3 is an update of the robotic arm v2, created at Humanos3D. The mechanical design of the device is a variant of the [Kwawu Arm (by Jacquin Buchanan)] (http://ocltoolkit.h2020ibus.eu/product/kwawu-socket-design-external-affiliate-product). On the next menu, some of these links redirect to steps of the first version since they are the same for this one.
+The Robotic Arm V3 is an update of the robotic arm v2, created at Humanos3D. The mechanical design of the device is a variant of the [Kwawu Arm (by Jacquin Buchanan)] (http://ocltoolkit.h2020ibus.eu/product/kwawu-socket-design-external-affiliate-product). On the next menu, some of these links redirect to steps of the first or second version since they are the same for this one.
 
 1. Preparation
     1. [Parts List](https://github.com/Humanos3D/RoboticArmV3/wiki/Parts-list-V3)
-    1. [Patient Information Collection]()
-    1. [File Preparation]()
-    1. [Form Fitting Insert]()
+    1. [Patient Information Collection](https://github.com/Humanos3D/ElMedalloBionicArm/wiki/v1-Patient-Information)
+    1. [File Preparation](https://github.com/Humanos3D/RoboticArmV2/wiki/File-Preparation-V2)
+    1. [Form Fitting Insert](https://github.com/Humanos3D/ElMedalloBionicArm/wiki/v1-Form-Fitting-Insert)
 1. Manufacture
-    1. [Printing]()
-    1. [Order the PCB design]()
-    1. [EMG Calibration]()
+    1. [Printing](https://github.com/Humanos3D/ElMedalloBionicArm/wiki/v1-Printing)
+    1. [EMG Sender and EMG Receiver]()
     1. [Loading Code]()
 1. Assembly
-    1. [Assembling Kwawu Arm]() 
+    1. [Assembling Kwawu Arm](https://github.com/Humanos3D/RoboticArmV2/wiki/Assembling-Kwawu-Arm-for-V2) 
 1. User Guide
-    1. [User Guide]()
+    1. [User Guide](https://github.com/Humanos3D/RoboticArmV2/wiki/Robotic-Arm-V2-User-Guide)
 
 
 >This work is licensed under the Creative Commons Attribution 4.0 International License. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/ or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA.

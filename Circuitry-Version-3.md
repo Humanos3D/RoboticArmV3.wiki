@@ -19,8 +19,18 @@ Another main change from the previous version is the addition of ESP8266, this o
 <img src =  "https://github.com/Humanos3D/RoboticArmV2/blob/master/wiki_images/esp8266.png">
 </div>
 
-So for this version we'll actually have two different and separate circuits, one is used to acquire and send the user's contractions and the second is for activating the arm to open or close its hand. The first schematic below is for the ESP32 circuitry, details about how to upload the code are explained [here]()
+So for this version we'll actually have two different and separate circuits, one is used to acquire and send the user's contractions and the second is for activating the arm to open or close its hand. The schematic of the circuit for the acquisition and sending of the signal is shown, this is powered by 3.7V LiPo battery, followed by a Buck type voltage converter ensuring protection against voltage spikes and regulation at 3.3 V. Also shown is the pinout of the OYMotion sensor with the ESP8266 and an on / off switch. Details about how to upload the code to this circuit are explained [here]().
 
 <div align="center">
 <img src =  "https://github.com/Humanos3D/RoboticArmV2/blob/master/wiki_images/Sender.jpg">
 </div>
+
+It is ideal if the circuit is first tried on a breadboard, the tools and elements needed are detailed [here](). The following schematic is for the ESP8266 circuitry, it consists of a battery holder for two Li-Ion batteries of 3.7 V and 1800 mAh of power; in the middle we can see the voltage regulation components made up of a linear voltage regulator L7805 that provides 5V and a Buck-type converter that regulates the voltage to 3.6V, each with its respective decoupling capacitors. Following this, the ESP32 is shown, which is powered at 3.6 V and indicates the pins assigned to send the different torque positions to the pair of servomotors, which are shown at the bottom of the schematic.
+
+<div align="center">
+<img src =  "https://github.com/Humanos3D/RoboticArmV2/blob/master/wiki_images/Receiver.jpg">
+</div>
+
+### Circuit Fabrication Tips
+- Visually inspect each soldered joint for compliance with schematic, size, appearance, shorts, and residual damage to components/PCB; cooled solder joints will appear dull and globular, indicating questionable continuity across the connection; long applications of heat to the PCB, integrated circuits, and other components can lead to circuit failure/shorting and potential fire hazard.
+- Use a multi-meter to test connections (by measuring the resistance across contacts) after creating each new soldering joint; this will slow down your fabrication process, but likely save future worry during test/debugging; identified discontinuities can be addressed immediately rather having to reverse engineer in the case of future malfunction.

@@ -19,7 +19,7 @@ Another main change from the previous version is the addition of ESP8266, this o
 <img src =  "https://github.com/Humanos3D/RoboticArmV2/blob/master/wiki_images/esp8266.png">
 </div>
 
-So for this version we'll actually have two different and separate circuits, one is used to acquire and send the user's contractions and the second is for activating the arm to open or close its hand. The schematic of the circuit for the acquisition and sending of the signal is shown, this is powered by 3.7V LiPo battery, followed by a Buck type voltage converter ensuring protection against voltage spikes and regulation at 3.3 V. Also shown is the pinout of the OYMotion sensor with the ESP8266 and an on / off switch. Details about how to upload the code to this circuit are explained [here](https://github.com/Humanos3D/RoboticArmV3/wiki/Circuitry-Version-3).
+So for this version we'll actually have two different and separate circuits, one is used to acquire and send the user's contractions and the second is for activating the arm to open or close its hand. The schematic of the circuit for the acquisition and sending of the signal is shown, this is powered by 3.7V LiPo battery, followed by a Buck type voltage converter ensuring protection against voltage spikes and regulation at 3.3 V. Also shown is the pinout of the OYMotion sensor with the ESP8266 and an on / off switch. Details about how to upload the code to this circuit are explained [here](https://github.com/Humanos3D/RoboticArmV3/wiki/Loading-code-V3).
 
 <div align="center">
 <img src =  "https://github.com/Humanos3D/RoboticArmV2/blob/master/wiki_images/Sender.jpg">

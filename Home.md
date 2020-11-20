@@ -1,6 +1,6 @@
 # Robotic Arm Version 3: Wireless Arm
 
-The Robotic Arm V3 is an update of the robotic arm v2, created at Humanos3D. The mechanical design of the device is a variant of the [Kwawu Arm (by Jacquin Buchanan)] (http://ocltoolkit.h2020ibus.eu/product/kwawu-socket-design-external-affiliate-product). On the next menu, some of these links redirect to steps of the first or second version since they are the same for this one. The coding and electronic designs where made by Mauricio Cano Bedoya
+The Robotic Arm V3 is an update of the robotic arm v2, created at Humanos3D. The mechanical design of the device is a variant of the [Kwawu Arm (by Jacquin Buchanan)] (http://ocltoolkit.h2020ibus.eu/product/kwawu-socket-design-external-affiliate-product). On the next menu, some of these links redirect to steps of the first or second version since they are the same for this one. The coding and electronic designs where made by Mauricio Cano Bedoya.
 
 1. Preparation
     1. [Parts List](https://github.com/Humanos3D/RoboticArmV3/wiki/Parts-list-V3)

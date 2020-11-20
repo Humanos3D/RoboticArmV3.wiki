@@ -12,6 +12,8 @@ The Robotic Arm V3 is an update of the robotic arm v2, created at Humanos3D. The
     1. [Circuitry: ESP32 and ESP8266](https://github.com/Humanos3D/RoboticArmV3/wiki/Circuitry-Version-3)
     1. [Loading Code](https://github.com/Humanos3D/RoboticArmV3/wiki/Loading-code-V3)
     1. [Codes](https://github.com/Humanos3D/RoboticArmV3/wiki/Codes-for-V3)
+    1. [Calibration](https://github.com/Humanos3D/robotic-arm/wiki/EMG-Calibration-Version-2)
+
 
 1. Assembly
     1. [Assembling Kwawu Arm](https://github.com/Humanos3D/RoboticArmV2/wiki/Assembling-Kwawu-Arm-for-V2) 

@@ -82,5 +82,6 @@ CLOSED_HAND| If using another type of servo: servo.write(180) | 20
 GRIP_DELAY| A delay while the hand is moving, this variable is in miliseconds | 300
 TIMEOUT| Time after wich the servos will stop trying to turn | 1000
 
+Remember to load the codes as it is instructioned on [here](https://github.com/Humanos3D/RoboticArmV3/wiki/Loading-code-V3), and don't forget to set the MAC addresses!
 
 
